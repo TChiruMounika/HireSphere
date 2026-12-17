@@ -117,3 +117,4 @@ npm run dev
 - **Database**: Host PostgreSQL on **Neon** (`DATABASE_URL`).
 - **Backend (`apps/server`)**: Deploy to **Render** or **Railway** with root/build command `npm run build --workspace=@hiresphere/shared && npm run build --workspace=server` and start command `npm run start --workspace=server`. Set `FRONTEND_URL` to your exact Vercel URL so CORS is restricted to the frontend origin, and set a strong `JWT_SECRET`.
 - **Frontend (`apps/web`)**: Deploy to **Vercel** with build command `npm run build --workspace=@hiresphere/shared && npm run build --workspace=web`, output directory `apps/web/dist`, and `VITE_API_URL` pointing to your Render/Railway backend URL.
+# hello
